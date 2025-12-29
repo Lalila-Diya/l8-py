@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="result1"></p>
+    <script>
+        class Person{
+            constructor(d){
+                this.name = d;
+            }
+        
+            static hello() {
+                return "Hello";
+            }
+        }
+        
+        class Info extends Person {z
+            constructor(name,city){
+                super(name);
+                this.city = city;
+            }
+            show() {
+            return Person.hello() + this.name + '. She is from' + this.city
+            }
+        }
+        let onj = new Info("Diya","Chandigarh");
+        document.getElementById("result1").innerHTML = obj.show();
+    </script>
+</body>
+</html>
